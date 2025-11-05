@@ -1,1 +1,0 @@
-# student-management-system-html-css-js-php-mysql
